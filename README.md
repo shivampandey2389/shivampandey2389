@@ -5,7 +5,6 @@
 
 - 💬 Ask me about python,javascript and java
 
-- 📫 How to reach me shivampandey2389@gmail.com
 
 <h3 align="left">Connect with me:</h3>
 <p align="left" target="blank"><a href="https://twitter.com/shivampandey050" target="blank"><img align="center" src="https://static.toiimg.com/thumb/msid-102075304,width-1280,height-720,resizemode-4/102075304.jpg" alt="@shivampandey050" height="35" width="60" /></a>
